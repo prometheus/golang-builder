@@ -7,16 +7,16 @@
 
 Docker Builder Image for cross-building Golang Prometheus projects.
 
-- `latest`, `main`, `1.27.4-main`, `1.27.4-main` ([1.27.4/main/Dockerfile](1.27.4/main/Dockerfile))
-- `arm`, `1.27.4-arm`, `1.27.4-arm` ([1.27.4/arm/Dockerfile](1.27.4/arm/Dockerfile))
-- `powerpc`, `1.27.4-powerpc`, `1.27.4-powerpc` ([1.27.4/powerpc/Dockerfile](1.27.4/powerpc/Dockerfile))
-- `mips`, `1.27.4-mips`, `1.27.4-mips` ([1.27.4/mips/Dockerfile](1.27.4/mips/Dockerfile))
-- `s390x`, `1.27.4-s390x`, `1.27.4-s390x` ([1.27.4/s390x/Dockerfile](1.27.4/s390x/Dockerfile))
-- `1.26-main`, `1.26.11-main` ([1.26/main/Dockerfile](1.26/main/Dockerfile))
-- `arm`, `1.26-arm`, `1.26.11-arm` ([1.26/arm/Dockerfile](1.26/arm/Dockerfile))
-- `powerpc`, `1.26-powerpc`, `1.26.11-powerpc` ([1.26/powerpc/Dockerfile](1.26/powerpc/Dockerfile))
-- `mips`, `1.26-mips`, `1.26.11-mips` ([1.26/mips/Dockerfile](1.26/mips/Dockerfile))
-- `s390x`, `1.26-s390x`, `1.26.11-s390x` ([1.26/s390x/Dockerfile](1.26/s390x/Dockerfile))
+- `latest`, `main`, `1.27.5-main`, `1.27.5-main` ([1.27.5/main/Dockerfile](1.27.5/main/Dockerfile))
+- `arm`, `1.27.5-arm`, `1.27.5-arm` ([1.27.5/arm/Dockerfile](1.27.5/arm/Dockerfile))
+- `powerpc`, `1.27.5-powerpc`, `1.27.5-powerpc` ([1.27.5/powerpc/Dockerfile](1.27.5/powerpc/Dockerfile))
+- `mips`, `1.27.5-mips`, `1.27.5-mips` ([1.27.5/mips/Dockerfile](1.27.5/mips/Dockerfile))
+- `s390x`, `1.27.5-s390x`, `1.27.5-s390x` ([1.27.5/s390x/Dockerfile](1.27.5/s390x/Dockerfile))
+- `1.26-main`, `1.26.12-main` ([1.26/main/Dockerfile](1.26/main/Dockerfile))
+- `arm`, `1.26-arm`, `1.26.12-arm` ([1.26/arm/Dockerfile](1.26/arm/Dockerfile))
+- `powerpc`, `1.26-powerpc`, `1.26.12-powerpc` ([1.26/powerpc/Dockerfile](1.26/powerpc/Dockerfile))
+- `mips`, `1.26-mips`, `1.26.12-mips` ([1.26/mips/Dockerfile](1.26/mips/Dockerfile))
+- `s390x`, `1.26-s390x`, `1.26.12-s390x` ([1.26/s390x/Dockerfile](1.26/s390x/Dockerfile))
 
 ## Usage
 
